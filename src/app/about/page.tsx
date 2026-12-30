@@ -33,7 +33,7 @@ export default function AboutPage() {
           <div data-reveal className="space-y-5 text-lg leading-relaxed">
             <ul className="grid gap-3">
               <CheckItem>Monthly bookkeeping and reconciliation</CheckItem>
-              <CheckItem>GST and TDS compliance support</CheckItem>
+              <CheckItem>GST and TD compliance support</CheckItem>
               <CheckItem>Monthly profit and loss, balance sheet and trial balance</CheckItem>
               <CheckItem>Setup and support in {softwareList}</CheckItem>
               <CheckItem>Practical improvements to your accounting process</CheckItem>
