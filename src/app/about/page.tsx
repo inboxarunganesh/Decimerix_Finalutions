@@ -7,7 +7,7 @@ import { JsonLd, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { site, softwareList } from "@/config/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About Us: A Team of Accounting Professionals",
+  title: "About Us: A Team of Accounting Professional",
   description:
     "Decimerix Finalutions is a fully remote team of accounting professionals in Chennai, India, providing monthly bookkeeping and GST filing to small businesses.",
   path: "/about",
